@@ -1,26 +1,19 @@
-
 class Solution {
 public:
     int lengthOfLongestSubstring(string s) {
+        unordered_map<char,int>st;
         int n = s.length();
         int ans = 0;
-
-        for (int i = 0; i < n; i++) {
-
-            string temp = "";
-
-            for (int j = i; j < n; j++) {
-
-                if (temp.find(s[j]) != string::npos) {
-                    break;
-                }
-
-                temp += s[j];
-
-                ans = max(ans, (int)temp.length());
+        int left = 0;
+        for(int i =0; i < n; i++){
+            char ch = s[i];
+            if(st.find(ch) != st.end() && st[ch] >= left){
+                left = st[ch] + 1;
             }
+            st[ch] = i;
+            int len = i - left + 1;
+            ans = max(len,ans);
         }
-
-        return ans;
+       return ans;
     }
 };
