@@ -46,6 +46,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0383-ransom-note](https://github.com/Princetak10/leetcode-solutions/tree/master/0383-ransom-note) |
 | [0678-valid-parenthesis-string](https://github.com/Princetak10/leetcode-solutions/tree/master/0678-valid-parenthesis-string) |
 | [0771-jewels-and-stones](https://github.com/Princetak10/leetcode-solutions/tree/master/0771-jewels-and-stones) |
+| [0784-letter-case-permutation](https://github.com/Princetak10/leetcode-solutions/tree/master/0784-letter-case-permutation) |
 | [0831-masking-personal-information](https://github.com/Princetak10/leetcode-solutions/tree/master/0831-masking-personal-information) |
 | [0917-reverse-only-letters](https://github.com/Princetak10/leetcode-solutions/tree/master/0917-reverse-only-letters) |
 | [1614-maximum-nesting-depth-of-the-parentheses](https://github.com/Princetak10/leetcode-solutions/tree/master/1614-maximum-nesting-depth-of-the-parentheses) |
@@ -293,6 +294,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0136-single-number](https://github.com/Princetak10/leetcode-solutions/tree/master/0136-single-number) |
 | [0137-single-number-ii](https://github.com/Princetak10/leetcode-solutions/tree/master/0137-single-number-ii) |
 | [0231-power-of-two](https://github.com/Princetak10/leetcode-solutions/tree/master/0231-power-of-two) |
+| [0784-letter-case-permutation](https://github.com/Princetak10/leetcode-solutions/tree/master/0784-letter-case-permutation) |
 | [3304-find-the-k-th-character-in-string-game-i](https://github.com/Princetak10/leetcode-solutions/tree/master/3304-find-the-k-th-character-in-string-game-i) |
 ## Counting
 |  |
@@ -420,6 +422,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0046-permutations](https://github.com/Princetak10/leetcode-solutions/tree/master/0046-permutations) |
 | [0051-n-queens](https://github.com/Princetak10/leetcode-solutions/tree/master/0051-n-queens) |
 | [0078-subsets](https://github.com/Princetak10/leetcode-solutions/tree/master/0078-subsets) |
+| [0784-letter-case-permutation](https://github.com/Princetak10/leetcode-solutions/tree/master/0784-letter-case-permutation) |
 ## Algorithm X
 |  |
 | ------- |
